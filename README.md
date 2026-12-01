@@ -4,7 +4,7 @@
 <table><tr><td> 
 <div align="center">$$\mathsf{\color{#8658dc}⠀𝅄 𝗹𝗼𝗼𝗸𝗶\color{#876dc8}𝗻𝗴 𝗳𝗼\color{#8c7ab8}𝗿 𝗳𝗿𝗶\color{#8e86ab}𝗲𝗻𝗱𝘀 \color{#9494a0}!! 𝘄𝗵\color{#9a9d94}𝗶𝘀\color{#96a193}𝗽𝗲𝗿\color{#98aa84} 𝗯𝟒\color{#9cb679} 𝗶𝗻𝘁, \color{#a1bd73}𝗰+𝗵 \color{#a5cc5f}𝗳𝗿𝗲𝗲𝗹𝘆}$$<br>
 <div align="center">$${\textsf{\color{#6d77d6}✧⠀⠀⠀🐛⠀.⠀⠀⠀⠀⠀⠀⠀\color{#f2f2fc}★☆\color{#876dc8}⠀⠀𝅄⠀⠀⠀⠀⠀(⠀⠀⠀!!⠀⠀⠀)}}$$<br> 
-<div align="center">$${\textsf{\color{#a3b746}𝗱𝗻𝗶 ; 𝗯𝗮𝘀𝗲 𝗮𝗻𝗱 𝗷𝘂𝗱𝗴𝗲 𝗯𝘆 𝘀𝘁𝗲𝗿𝗲𝗼𝘁𝘆𝗽𝗲𝘀 .. }}$$<br> 
+<div align="center">$${\textsf{\color{#a3b746}reki kyan & froggydude & aubrey & skeet 𝗶𝗿𝗹 .. }}$$<br> 
 
   </td></tr></table>
   
