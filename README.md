@@ -10,7 +10,7 @@
 <details>
   <summary>$${\textsf{\color{#a3b746} hungryy }}$$</summary>
 
-  mmmm chikenburger oomonomnomnmonmnom omnm onmo onmnm mmmm noomom onmomnom omo m nooom noomonom nom nomnomnomnomnom onomo nomonmomnomo momonmomnomnmnom onom nom nomnom omnomnom nom nomn mnomnmo monmonmonmnom nom nom nom nom nom nom nom nom nomno m nom nom nomnomnomnom nom nom onm nom mmmmmmm yummy nom nom nom nomno mnomno nom nom nom nom so fucking delicious
+  mmmm chikenburger oomonomnomnmonmnom omnm onmo onmnm mmmm noomom onmomnom omo m nooom noomonom nom nomnomnomnomnom onomo nomonmomnomo momonmomnomnmnom onom nom nomnom omnomnom nom nomn mnomnmo monmonmonmnom nom nom nom nom nom nom nom nom nomno m nom nom nomnomnomnom nom nom onm nom mmmmmmm yummy nom nom nom nomno mnomno nom nom nom nom sooooo fucking delicious nomnomnom
 
 </details>
 
