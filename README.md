@@ -1,5 +1,5 @@
 <div align="center"><h2>✧⠀⠀⠀🔮⠀.⠀⠀⠀⠀⠀⠀⠀★☆⠀⠀𝅄⠀⠀⠀⠀⠀(⠀⠀⠀!!⠀⠀⠀)</h2>
-<img width="1290" height="450" alt="image" src="https://github.com/user-attachments/assets/7d808234-2b8a-4dc6-8a1d-5fab4ba5efc4" /> 
+<img width="1290" height="430" alt="image" src="https://github.com/user-attachments/assets/7d808234-2b8a-4dc6-8a1d-5fab4ba5efc4" /> 
 <div align="center"><code style="color : red">U GOT JESUS ON THE DASHBOARD BUT THE DEVIL'S UNDER MY HOOD</code><br>
 <table><tr><td> 
 <div align="center">$$\mathsf{\color{#8658dc}⠀𝅄 𝗹𝗼𝗼𝗸𝗶\color{#876dc8}𝗻𝗴 𝗳𝗼\color{#8c7ab8}𝗿 𝗳𝗿𝗶\color{#8e86ab}𝗲𝗻𝗱𝘀!! :𝗽\color{#9494a0} 𝘄𝗵\color{#9a9d94}𝗶𝘀\color{#96a193}𝗽𝗲𝗿\color{#98aa84} 𝗯𝟒\color{#9cb679} 𝗶𝗻𝘁, \color{#a1bd73}𝗰+𝗵+𝗸 \color{#a5cc5f}𝗳𝗿𝗲𝗲𝗹𝘆}$$<br>
@@ -8,7 +8,7 @@
 
   </td></tr></table>
 <details>
-  <summary>$${\textsf{\color{#6d77d6} 𝗵𝘂𝗻𝗴𝗿𝘆𝘆 }}$$</summary>
+  <summary>$${\textsf{\color{#a3b746} hungrrrryy }}$$</summary>
 
   mmmm chikenburger oomonomnomnmonmnom omnm onmo onmnm mmmm noomom onmomnom omo m nooom noomonom nom nomnomnomnomnom onomo nomonmomnomo momonmomnomnmnom onom nom nomnom omnomnom nom nomn mnomnmo monmonmonmnom nom nom nom nom nom nom nom nom nomno m nom nom nomnomnomnom nom nom onm nom mmmmmmm yummy nom nom nom nomno mnomno nom nom nom nom sooooo fucking delicious nomnomnom
 
