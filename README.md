@@ -17,13 +17,6 @@ $$\mathsf{\color{#a5cc5f}𝓐N 𝗘\color{#a1bd73}𝗔𝗧\color{#9cb679}𝗘�
 
 
 
-<div align="center">$$\mathsf{\color{#8658dc}⠀𝅄 𝗹𝗼𝗼𝗸𝗶\color{#876dc8}𝗻𝗴 𝗳𝗼\color{#8c7ab8}𝗿 𝗳𝗿𝗶\color{#8e86ab}𝗲𝗻𝗱𝘀!! :𝗽\color{#9494a0} 𝘄𝗵\color{#9a9d94}𝗶𝘀\color{#96a193}𝗽𝗲𝗿\color{#98aa84} 𝗯𝟒\color{#9cb679} 𝗶𝗻𝘁, \color{#a1bd73}𝗰+𝗵 \color{#a5cc5f}𝗳𝗿𝗲𝗲𝗹𝘆}$$<br>
-
-
-
-
-
-
 
 
 
